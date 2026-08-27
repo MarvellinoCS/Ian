@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoWays — Marvellino Christian Sanjoto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">MC<span>S</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#home">Home</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="nav-drawer">
+    <a href="../index.html#home">Home</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="case-header">
+  <div class="container">
+    <a href="../index.html#projects" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Back to Projects
+    </a>
+    <h1>GoWays</h1>
+    <p class="section-sub">A system that predicts location-specific air pollution and recommends cycling routes with lower PM2.5 exposure.</p>
+    <div class="tags">
+      <span class="tag">XGBoost</span><span class="tag">Machine Learning</span><span class="tag">Python</span><span class="tag">OpenAQ</span><span class="tag">OpenRouteService API</span><span class="tag">Data Processing</span>
+    </div>
+    <div class="btn-row">
+      <a href="https://github.com/Revanfer14/movair" target="_blank" rel="noopener" class="btn">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+      <span class="todo">[Add demo / app link]</span>
+    </div>
+  </div>
+</header>
+
+<div class="case-body">
+
+  <div class="case-block">
+    <span class="case-label">Overview</span>
+    <p>A cycling application that helps users find routes with lower air pollution exposure. The system predicts PM2.5 (fine particulate matter) concentrations at specific locations and factors that into route recommendations, rather than optimizing purely for distance or time.</p>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">The Problem</span>
+    <p>Cyclists have no easy way to know which route exposes them to less air pollution. Ground-truth PM2.5 readings only exist at fixed physical monitoring stations, so most locations along a potential route have no direct pollution data at all — it has to be predicted.</p>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">My Approach</span>
+    <p>I trained an XGBoost model to predict location-specific PM2.5 concentrations from environmental and location data, then used OpenAQ physical monitoring station data as a comparison and validation reference for the model's predictions. The predicted pollution levels were then combined with the OpenRouteService API to generate and recommend lower-exposure cycling routes.</p>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">Architecture / Workflow</span>
+    <div class="pipeline">
+      <div class="pipeline-step">Environmental &amp; Location Data</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">Data Processing</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">XGBoost Model</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">PM2.5 Prediction</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">OpenAQ Validation</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">OpenRouteService API</div><span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">Route Recommendation</div>
+    </div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">My Role</span>
+    <div class="todo-block">[Add: your specific role and what you personally built vs. any collaborators]</div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">Technologies</span>
+    <div class="tags">
+      <span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">OpenAQ</span><span class="tag">OpenRouteService API</span><span class="tag">Machine Learning</span><span class="tag">Data Processing</span><span class="tag">API Integration</span>
+    </div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">Results / Impact</span>
+    <div class="todo-block">[Add model performance metrics, e.g. prediction accuracy vs. OpenAQ ground truth, once available]</div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">Screenshots / Demo</span>
+    <div class="case-media">
+      <div class="placeholder-media">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+        Screenshots / demo coming soon
+      </div>
+    </div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">What I Learned</span>
+    <div class="todo-block">[Add: key technical takeaways from this project]</div>
+  </div>
+
+  <div class="case-block">
+    <span class="case-label">Links</span>
+    <div class="links-row">
+      <a href="https://github.com/Revanfer14/movair" target="_blank" rel="noopener" class="btn">GitHub Repository</a>
+    </div>
+    <span class="todo">[Add demo / app link once available]</span>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Marvellino Christian Sanjoto. Built from scratch.
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../js/main.js"></script>
+</body>
+</html>
