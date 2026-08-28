@@ -45,3 +45,8 @@ ENV/
 env.bak/
 venv.bak/
 .DS_Store
+
+# Raw video sources (large, unused by the site — compressed .mp4 versions in
+# public/ are what's actually embedded). Keep these locally, don't commit.
+public/Goways_demo.MOV
+public/Flex_demo.mov

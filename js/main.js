@@ -12,6 +12,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const clock = document.querySelector('#nav-clock');
+  if (clock) {
+    const formatter = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Jakarta',
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+    const update = () => { clock.textContent = `Jakarta · ${formatter.format(new Date())}`; };
+    update();
+    setInterval(update, 30000);
+  }
+
   const contactForm = document.querySelector('#contact-form');
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
