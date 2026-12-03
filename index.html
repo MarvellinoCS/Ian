@@ -14,10 +14,10 @@
 <meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="Portrait of Marvellino Christian Sanjoto">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#F3F5F4">
+<meta name="theme-color" content="#0A0908">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,7 +26,16 @@
 
 <nav class="nav" aria-label="Main">
   <div class="container">
-    <a href="#top" class="nav-name">Ian Sanjoto</a>
+    <a href="#top" class="nav-name" aria-label="Ian Sanjoto, home">
+      <svg class="logo" viewBox="0 0 100 114" width="100" height="114" aria-hidden="true" focusable="false">
+        <mask id="logo-cut">
+          <rect width="100" height="114" fill="#fff"/>
+          <circle cx="72" cy="84" r="31.5" fill="#000"/>
+        </mask>
+        <polygon class="logo-m" points="8,4 50,46 92,4 92,104 76,90 76,42.6 50,68.6 24,42.6 24,90 8,104" mask="url(#logo-cut)"/>
+        <path class="logo-c" d="M85.5 67.9A21 21 0 1 0 88.1 97.5" pathLength="1"/>
+      </svg>
+    </a>
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -40,55 +49,20 @@
 <main id="main">
 
 <header class="hero" id="top">
-  <div class="container">
-    <div class="hero-top">
-      <div>
-        <p class="hero-name">Marvellino Christian Sanjoto (Ian)</p>
-        <p class="hero-meta">Data &amp; ML Engineer · BINUS CS graduate · Apple Developer Academy</p>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>I build the data pipelines ML runs on, and ship ML into iOS apps.</h1>
+      <p class="hero-meta">Data &amp; ML Engineer · BINUS CS graduate · Apple Developer Academy</p>
+      <div class="actions">
+        <a class="button button-primary" href="mailto:mrvlchristianz0@gmail.com">Email me</a>
+        <a class="button" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
       </div>
-      <img class="hero-portrait" src="public/headshot.jpg" width="140" height="140" alt="Portrait of Marvellino Christian Sanjoto">
     </div>
-    <h1>I build the data pipelines ML runs on, and ship ML into iOS apps.</h1>
-    <div class="actions">
-      <a class="button button-primary" href="mailto:mrvlchristianz0@gmail.com">Email me</a>
-      <a class="button" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
-      <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/marvellinochristiansanjoto" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+    <figure class="portrait">
+      <img src="public/portrait-hero.jpg" width="800" height="1000" alt="Portrait of Marvellino Christian Sanjoto">
+      <figcaption>Marvellino Christian Sanjoto (Ian)</figcaption>
+    </figure>
   </div>
-
-  <figure class="pipeline" tabindex="0" role="img" aria-label="Pipeline I built at Charoen Pokphand: query time cut from 10 seconds to 2, data freshness from daily to hourly" data-pipeline>
-    <div class="container">
-      <ol class="pipeline-track" aria-hidden="true">
-        <li class="node">Source</li>
-        <li class="link"><i></i><i></i><i></i></li>
-        <li class="node node-silver">Silver</li>
-        <li class="link"><i></i><i></i><i></i></li>
-        <li class="node node-gold">Gold</li>
-        <li class="link"><i></i><i></i><i></i></li>
-        <li class="node">App</li>
-      </ol>
-      <dl class="readouts" aria-hidden="true">
-        <div class="readout">
-          <dt>Query time</dt>
-          <dd>
-            <span class="from">10.0 s</span>
-            <span class="leader"></span>
-            <span class="to" data-query>2.0 s</span>
-          </dd>
-        </div>
-        <div class="readout">
-          <dt>Freshness</dt>
-          <dd>
-            <span class="from">daily</span>
-            <span class="leader"></span>
-            <span class="to" data-freshness>hourly</span>
-          </dd>
-        </div>
-      </dl>
-      <p class="pipeline-caption" aria-hidden="true">The lakehouse pipelines I built at Charoen Pokphand Indonesia, before and after.</p>
-    </div>
-  </figure>
 </header>
 
 <section id="work">
@@ -97,7 +71,7 @@
       <h2>Selected work</h2>
     </div>
 
-    <article class="featured">
+    <article class="featured panel">
       <header class="featured-head">
         <h3>Lakehouse pipelines at Charoen Pokphand</h3>
         <p class="featured-where">Machine Learning Developer Intern at Charoen Pokphand Indonesia, Feb 2025 – Jan 2026</p>
@@ -113,11 +87,11 @@
       <dl class="facts">
         <div>
           <dt>Data freshness</dt>
-          <dd class="fact-value">daily → <span class="final">hourly</span></dd>
+          <dd class="fact-value">daily → <span class="final" data-arrive>hourly</span></dd>
         </div>
         <div>
           <dt>Query execution time</dt>
-          <dd class="fact-value">~10 s → <span class="final">~2 s</span><span class="fact-note">about 80% faster</span></dd>
+          <dd class="fact-value">~10 s → <span class="final" data-count-from="10" data-count-to="2">~2 s</span><span class="fact-note">about 80% faster</span></dd>
         </div>
         <div>
           <dt>Pipelines built end to end</dt>
@@ -130,7 +104,7 @@
       </dl>
     </article>
 
-    <ul class="rows">
+    <ul class="rows panel">
       <li class="row">
         <div>
           <h3>GoWays</h3>
@@ -243,7 +217,8 @@
       </div>
 
       <div>
-        <div class="table-wrap">
+        <div class="table-panel panel">
+          <div class="table-wrap">
           <table>
             <caption>Models and results</caption>
             <thead>
@@ -262,6 +237,7 @@
               <tr><th scope="row">MobileNet</th><td class="num">100%</td><td class="num">79.49%</td><td class="num">0.98</td></tr>
             </tbody>
           </table>
+          </div>
         </div>
         <p class="table-note">DenseNet201 had the highest AUC and YOLO the highest test accuracy; the gap between training and test accuracy for several models points to overfitting on a small dataset, which is the main limitation of this study.</p>
       </div>
@@ -278,7 +254,7 @@
       <div class="about-text">
         <p>I build the data pipelines machine learning depends on, and I've shipped on-device ML in iOS apps. At Charoen Pokphand Indonesia I moved a lakehouse from daily to hourly data and cut a 10-second query to 2. At Apple Developer Academy @ BINUS I build iOS apps where the model runs on the phone. I've also co-authored a published deep learning study and wrote my thesis on colorectal cancer prediction.</p>
       </div>
-      <div class="education">
+      <div class="education panel">
         <h3>Education</h3>
         <p>Bachelor of Computer Science, BINUS University</p>
         <dl>
@@ -302,7 +278,7 @@
     <div class="section-head">
       <h2>Skills, by where I used them</h2>
     </div>
-    <dl class="skills">
+    <dl class="skills panel">
       <div>
         <dt>Data engineering<span>Charoen Pokphand lakehouse</span></dt>
         <dd>Apache Kafka, Apache Flink, Apache Airflow, Apache Pinot, Airbyte, Dremio (reflection tables, query optimization, table compaction), SQL, Kubernetes</dd>
@@ -391,7 +367,10 @@
     <p>Open to Data Engineering, ML Engineering and iOS + ML roles in Jakarta, remote or abroad.</p>
     <div class="email">
       <a href="mailto:mrvlchristianz0@gmail.com" data-email>mrvlchristianz0@gmail.com</a>
-      <button class="button" type="button" data-copy>Copy email</button>
+      <button class="button copy" type="button" data-copy>
+        <span>Copy email</span>
+        <span aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3 8.5l3 3 7-7"/></svg>Copied</span>
+      </button>
       <span class="visually-hidden" role="status" data-copy-status></span>
     </div>
     <div class="actions">
