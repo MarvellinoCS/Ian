@@ -44,13 +44,21 @@
     <div class="hero-top">
       <div>
         <p class="hero-name">Marvellino Christian Sanjoto (Ian)</p>
-        <h1>I build the data pipelines ML runs on, and ship ML into iOS apps.</h1>
         <p class="hero-meta">Data &amp; ML Engineer · BINUS CS graduate · Apple Developer Academy</p>
       </div>
-      <img class="hero-portrait" src="public/headshot.jpg" width="180" height="180" alt="Portrait of Marvellino Christian Sanjoto">
+      <img class="hero-portrait" src="public/headshot.jpg" width="140" height="140" alt="Portrait of Marvellino Christian Sanjoto">
     </div>
+    <h1>I build the data pipelines ML runs on, and ship ML into iOS apps.</h1>
+    <div class="actions">
+      <a class="button button-primary" href="mailto:mrvlchristianz0@gmail.com">Email me</a>
+      <a class="button" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
+      <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/marvellinochristiansanjoto" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
 
-    <figure class="pipeline" tabindex="0" role="img" aria-label="Pipeline I built at Charoen Pokphand: query time cut from 10 seconds to 2, data freshness from daily to hourly" data-pipeline>
+  <figure class="pipeline" tabindex="0" role="img" aria-label="Pipeline I built at Charoen Pokphand: query time cut from 10 seconds to 2, data freshness from daily to hourly" data-pipeline>
+    <div class="container">
       <ol class="pipeline-track" aria-hidden="true">
         <li class="node">Source</li>
         <li class="link"><i></i><i></i><i></i></li>
@@ -78,15 +86,9 @@
           </dd>
         </div>
       </dl>
-    </figure>
-
-    <div class="actions">
-      <a class="button button-primary" href="mailto:mrvlchristianz0@gmail.com">Email me</a>
-      <a class="button" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
-      <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/marvellinochristiansanjoto" target="_blank" rel="noopener">LinkedIn</a>
+      <p class="pipeline-caption" aria-hidden="true">The lakehouse pipelines I built at Charoen Pokphand Indonesia, before and after.</p>
     </div>
-  </div>
+  </figure>
 </header>
 
 <section id="work">
@@ -96,11 +98,15 @@
     </div>
 
     <article class="featured">
-      <div>
+      <header class="featured-head">
         <h3>Lakehouse pipelines at Charoen Pokphand</h3>
         <p class="featured-where">Machine Learning Developer Intern at Charoen Pokphand Indonesia, Feb 2025 – Jan 2026</p>
+      </header>
+      <div>
         <h4>The problem</h4>
         <p>The data platform behind the company's analytics and ML use cases is a lakehouse with Silver and Gold layers, spanning hundreds of tables and millions of rows. Data refreshed once a day, and queries took around 10 seconds.</p>
+      </div>
+      <div>
         <h4>What I did</h4>
         <p>I built and maintained 2 end-to-end pipelines covering ingestion, transformation, upserts, scheduling and delivery, using Airbyte, Apache Kafka, Apache Flink and Apache Airflow. I then used Dremio reflection tables, query optimization and table compaction to bring query times down.</p>
       </div>
@@ -225,36 +231,40 @@
     </div>
 
     <div class="paper">
-      <h3>A Comparative Study of Deep Learning Algorithms for Image-Based Classification of Hyperpigmented Skin Disease</h3>
-      <p class="paper-venue">Procedia Computer Science, Elsevier. Co-author.</p>
-      <p>The study compares deep learning models for classifying hyperpigmented skin conditions from dermatoscopy images, aimed at supporting more accurate and accessible early detection.</p>
-      <div class="row-links">
-        <a href="https://doi.org/10.1016/j.procs.2024.10.342" target="_blank" rel="noopener">Read the paper</a>
-        <a href="https://github.com/MarvellinoCS/Hyperpigmented-Skin-Disease-Classification" target="_blank" rel="noopener">Code on GitHub</a>
-        <a href="projects/research-hyperpigmented.html">Case study</a>
+      <div>
+        <h3>A Comparative Study of Deep Learning Algorithms for Image-Based Classification of Hyperpigmented Skin Disease</h3>
+        <p class="paper-venue">Procedia Computer Science, Elsevier. Co-author.</p>
+        <p>The study compares deep learning models for classifying hyperpigmented skin conditions from dermatoscopy images, aimed at supporting more accurate and accessible early detection.</p>
+        <div class="row-links">
+          <a href="https://doi.org/10.1016/j.procs.2024.10.342" target="_blank" rel="noopener">Read the paper</a>
+          <a href="https://github.com/MarvellinoCS/Hyperpigmented-Skin-Disease-Classification" target="_blank" rel="noopener">Code on GitHub</a>
+          <a href="projects/research-hyperpigmented.html">Case study</a>
+        </div>
       </div>
 
-      <div class="table-wrap">
-        <table>
-          <caption>Models and results</caption>
-          <thead>
-            <tr>
-              <th scope="col">Model</th>
-              <th scope="col" class="num">Training accuracy</th>
-              <th scope="col" class="num">Test accuracy</th>
-              <th scope="col" class="num">AUC</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">YOLO</th><td class="num">97.43%</td><td class="num best">97.56%</td><td class="num">0.97</td></tr>
-            <tr><th scope="row">DenseNet201</th><td class="num">100%</td><td class="num">87.18%</td><td class="num best">0.99</td></tr>
-            <tr><th scope="row">InceptionResNetV2</th><td class="num">98.77%</td><td class="num">89.74%</td><td class="num">0.94</td></tr>
-            <tr><th scope="row">GoogLeNet</th><td class="num">93.8%</td><td class="num">87.18%</td><td class="num">0.90</td></tr>
-            <tr><th scope="row">MobileNet</th><td class="num">100%</td><td class="num">79.49%</td><td class="num">0.98</td></tr>
-          </tbody>
-        </table>
+      <div>
+        <div class="table-wrap">
+          <table>
+            <caption>Models and results</caption>
+            <thead>
+              <tr>
+                <th scope="col">Model</th>
+                <th scope="col" class="num">Training accuracy</th>
+                <th scope="col" class="num">Test accuracy</th>
+                <th scope="col" class="num">AUC</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">YOLO</th><td class="num">97.43%</td><td class="num best">97.56%</td><td class="num">0.97</td></tr>
+              <tr><th scope="row">DenseNet201</th><td class="num">100%</td><td class="num">87.18%</td><td class="num best">0.99</td></tr>
+              <tr><th scope="row">InceptionResNetV2</th><td class="num">98.77%</td><td class="num">89.74%</td><td class="num">0.94</td></tr>
+              <tr><th scope="row">GoogLeNet</th><td class="num">93.8%</td><td class="num">87.18%</td><td class="num">0.90</td></tr>
+              <tr><th scope="row">MobileNet</th><td class="num">100%</td><td class="num">79.49%</td><td class="num">0.98</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">DenseNet201 had the highest AUC and YOLO the highest test accuracy; the gap between training and test accuracy for several models points to overfitting on a small dataset, which is the main limitation of this study.</p>
       </div>
-      <p class="table-note">DenseNet201 had the highest AUC and YOLO the highest test accuracy; the gap between training and test accuracy for several models points to overfitting on a small dataset, which is the main limitation of this study.</p>
     </div>
   </div>
 </section>
