@@ -87,7 +87,7 @@ function setUpFacts() {
   const settled = query.textContent;
   const duration = 1200;
 
-  query.textContent = `~${from} s`;
+  query.textContent = from;
   facts.classList.add('is-waiting');
 
   const observer = new IntersectionObserver(([entry]) => {
@@ -100,7 +100,7 @@ function setUpFacts() {
       const eased = 1 - (1 - progress) ** 3;
 
       if (progress < 1) {
-        query.textContent = `~${Math.round(from - (from - to) * eased)} s`;
+        query.textContent = Math.round(from - (from - to) * eased);
         requestAnimationFrame(step);
       } else {
         query.textContent = settled;
