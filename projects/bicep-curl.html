@@ -3,138 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flex — Marvellino Christian Sanjoto</title>
+<title>Flex — Marvellino Christian Sanjoto (Ian)</title>
+<meta name="description" content="Flex is an iOS app that counts bicep-curl repetitions in real time with pose detection from Apple's Vision framework.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Flex — Marvellino Christian Sanjoto (Ian)">
+<meta property="og:description" content="Flex is an iOS app that counts bicep-curl repetitions in real time with pose detection from Apple's Vision framework.">
+<meta property="og:image" content="https://marvellinocs.github.io/Ian/public/portrait.jpg">
+<meta name="theme-color" content="#F3F5F4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
   <div class="container">
-    <a href="../index.html" class="nav-logo">MC</a>
+    <a href="../index.html" class="nav-name">Ian Sanjoto</a>
     <ul class="nav-links">
-      <li><a href="../index.html#home">Home</a></li>
-      <li><a href="../index.html#projects">Projects</a></li>
-      <li><a href="../index.html#about">About</a></li>
-      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#work">Work</a></li>
       <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#research">Research</a></li>
       <li><a href="../index.html#contact">Contact</a></li>
     </ul>
-    <span class="nav-clock" id="nav-clock"></span>
-    <button class="nav-toggle" aria-label="Toggle menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
-    </button>
-  </div>
-  <div class="nav-drawer">
-    <a href="../index.html#home">Home</a>
-    <a href="../index.html#projects">Projects</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#experience">Experience</a>
-    <a href="../index.html#contact">Contact</a>
+    <span class="nav-clock">Jakarta <time class="data" data-clock>--:--</time> (UTC+7)</span>
   </div>
 </nav>
 
+<main id="main">
+
 <header class="case-header">
   <div class="container">
-    <a href="../index.html#projects" class="back-link">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-      Back to Projects
-    </a>
+    <a href="../index.html#work" class="back">Back to all work</a>
     <h1>Flex</h1>
-    <p class="section-sub">An iOS app that uses Apple's Vision framework to detect exercise movement and count bicep curl repetitions in real time.</p>
-    <div class="tags">
-      <span class="tag">Vision</span><span class="tag">Computer Vision</span><span class="tag">Swift</span><span class="tag">iOS</span>
-    </div>
-    <div class="btn-row">
-      <a href="https://github.com/MarvellinoCS/Flex" target="_blank" rel="noopener" class="btn">
-        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        GitHub
-      </a>
+    <p class="lede">An iOS app that uses Apple's Vision framework to detect exercise movement and count bicep-curl repetitions in real time.</p>
+    <div class="row-links">
+      <a href="https://github.com/MarvellinoCS/Flex" target="_blank" rel="noopener">GitHub repository</a>
     </div>
   </div>
 </header>
 
 <div class="case-body">
+  <div class="container">
 
-  <div class="case-block">
-    <span class="case-label">Overview</span>
-    <p>An iOS application that counts bicep curl repetitions automatically by detecting the user's exercise movement using computer vision.</p>
-  </div>
-
-  <div class="case-block">
-    <span class="case-label">The Problem</span>
-    <p>Manually tracking reps during a workout is easy to lose count of and breaks focus from the exercise itself.</p>
-  </div>
-
-  <div class="case-block">
-    <span class="case-label">My Approach</span>
-    <p>I used Apple's Vision framework to perform movement analysis on the user's arm during a workout, detecting curl repetitions and counting them automatically as the user exercises.</p>
-  </div>
-
-  <div class="case-block">
-    <span class="case-label">Architecture / Workflow</span>
-    <div class="pipeline">
-      <div class="pipeline-step">Camera Input</div><span class="pipeline-arrow">→</span>
-      <div class="pipeline-step">Vision Framework Pose Detection</div><span class="pipeline-arrow">→</span>
-      <div class="pipeline-step">Movement Analysis</div><span class="pipeline-arrow">→</span>
-      <div class="pipeline-step">Rep Counting</div>
+    <div class="case-block">
+      <h2>Overview</h2>
+      <div>
+        <p>An iOS application that counts bicep-curl repetitions automatically by detecting the user's exercise movement with computer vision.</p>
+      </div>
     </div>
-  </div>
 
-  <div class="case-block">
-    <span class="case-label">My Role</span>
-    <p>Fullstack iOS Developer — built the entire Flex app solo, front to back.</p>
-  </div>
-
-  <div class="case-block">
-    <span class="case-label">Technologies</span>
-    <div class="tags">
-      <span class="tag">Swift</span><span class="tag">iOS</span><span class="tag">Vision</span><span class="tag">Computer Vision</span>
+    <div class="case-block">
+      <h2>The problem</h2>
+      <div>
+        <p>Counting reps by hand during a workout is easy to lose track of, and it pulls your focus away from the exercise itself.</p>
+      </div>
     </div>
-  </div>
 
-  <!--
-  <div class="case-block">
-    <span class="case-label">Results / Impact</span>
-    <div class="todo-block">[Add measurable results, e.g. rep-counting accuracy, once available]</div>
-  </div>
-  -->
-
-  <div class="case-block">
-    <span class="case-label">Screenshots / Demo</span>
-    <div class="case-media-portrait">
-      <video controls preload="metadata">
-        <source src="../public/Flex_demo.mp4" type="video/mp4">
-      </video>
+    <div class="case-block">
+      <h2>My approach</h2>
+      <div>
+        <p>I used Apple's Vision framework to analyze the movement of the user's arm during a workout, detecting curl repetitions and counting them automatically as the user exercises.</p>
+      </div>
     </div>
-  </div>
 
-  <!--
-  <div class="case-block">
-    <span class="case-label">What I Learned</span>
-    <div class="todo-block">[Add: key technical takeaways from this project]</div>
-  </div>
-  -->
-
-  <div class="case-block">
-    <span class="case-label">Links</span>
-    <div class="links-row">
-      <a href="https://github.com/MarvellinoCS/Flex" target="_blank" rel="noopener" class="btn">GitHub Repository</a>
+    <div class="case-block">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><span>Camera input</span></li>
+        <li><span>Vision pose detection</span></li>
+        <li><span>Movement analysis</span></li>
+        <li><span>Rep counting</span></li>
+      </ol>
     </div>
-  </div>
 
+    <div class="case-block">
+      <h2>My role</h2>
+      <div>
+        <p>Full-stack iOS developer. I built the whole Flex app solo, front to back.</p>
+      </div>
+    </div>
+
+    <div class="case-block">
+      <h2>Technologies</h2>
+      <div>
+        <p>Swift, iOS, Vision, computer vision</p>
+      </div>
+    </div>
+
+    <!--
+    <div class="case-block">
+      <span class="case-label">Results / Impact</span>
+      <div class="todo-block">[Add measurable results, e.g. rep-counting accuracy, once available]</div>
+    </div>
+    -->
+
+    <div class="case-block">
+      <h2>Demo</h2>
+      <div class="case-media portrait">
+        <video controls preload="metadata" aria-label="Flex app demo">
+          <source src="../public/Flex_demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <!--
+    <div class="case-block">
+      <span class="case-label">What I Learned</span>
+      <div class="todo-block">[Add: key technical takeaways from this project]</div>
+    </div>
+    -->
+
+  </div>
 </div>
+
+</main>
 
 <footer>
   <div class="container">
-    © <span id="year"></span> Marvellino Christian Sanjoto. Built from scratch.
+    © <span data-year>2026</span> Marvellino Christian Sanjoto. Built from scratch.
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="../js/main.js"></script>
 </body>
 </html>

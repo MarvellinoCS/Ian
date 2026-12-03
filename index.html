@@ -3,476 +3,403 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marvellino Christian Sanjoto — AI/ML &amp; Computer Vision</title>
-<meta name="description" content="Computer Science graduate focused on AI/ML, Computer Vision, and Data Engineering. Portfolio of applied ML, computer vision, and production data pipeline projects.">
+<title>Marvellino Christian Sanjoto (Ian) — Data &amp; ML Engineer</title>
+<meta name="description" content="Data &amp; ML Engineer. Production data pipelines (Kafka, Flink, Airflow, Dremio) and on-device ML in iOS apps (Core ML, Vision). CS graduate, BINUS University.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marvellinocs.github.io/Ian/">
+<meta property="og:title" content="Marvellino Christian Sanjoto (Ian) — Data &amp; ML Engineer">
+<meta property="og:description" content="Data &amp; ML Engineer. Production data pipelines (Kafka, Flink, Airflow, Dremio) and on-device ML in iOS apps (Core ML, Vision). CS graduate, BINUS University.">
+<meta property="og:image" content="https://marvellinocs.github.io/Ian/public/portrait.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Portrait of Marvellino Christian Sanjoto">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#F3F5F4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
   <div class="container">
-    <a href="#" class="nav-logo">MC</a>
+    <a href="#top" class="nav-name">Ian Sanjoto</a>
     <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <span class="nav-clock" id="nav-clock"></span>
-    <button class="nav-toggle" aria-label="Toggle menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
-    </button>
-  </div>
-  <div class="nav-drawer">
-    <a href="#home">Home</a>
-    <a href="#projects">Projects</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
+    <span class="nav-clock">Jakarta <time class="data" data-clock>--:--</time> (UTC+7)</span>
   </div>
 </nav>
 
-<!-- ============ HERO ============ -->
-<header class="hero" id="home">
+<main id="main">
+
+<header class="hero" id="top">
   <div class="container">
-    <div>
-      <h1 class="hero-name">Marvellino Christian Sanjoto <span class="hero-nickname">(Ian)</span></h1>
-      <div class="hero-title">Computer Science Graduate · AI/ML &amp; Computer Vision · Data Engineering</div>
-      <p class="hero-statement">I build intelligent applications by combining Machine Learning, Computer Vision, and data-driven systems — from production data pipelines to Core ML-powered iOS apps.</p>
-      <div class="btn-row">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener" class="btn">
-          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/marvellino-christian-sanjoto-4423b02b8" target="_blank" rel="noopener" class="btn">
-          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.5 0h-11A2.5 2.5 0 0 0 0 2.5v11A2.5 2.5 0 0 0 2.5 16h11a2.5 2.5 0 0 0 2.5-2.5v-11A2.5 2.5 0 0 0 13.5 0zM4.94 13.5H2.42V6h2.52v7.5zM3.68 4.92a1.46 1.46 0 1 1 0-2.92 1.46 1.46 0 0 1 0 2.92zM13.5 13.5h-2.51V9.85c0-.87-.02-2-1.22-2-1.22 0-1.4.95-1.4 1.93v3.72H5.86V6h2.41v1.03h.03c.34-.64 1.16-1.32 2.38-1.32 2.55 0 3.02 1.68 3.02 3.86v3.93z"/></svg>
-          LinkedIn
-        </a>
-        <a href="public/CV_Marvellino_Christian_Sanjoto.pdf" download class="btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Resume
-        </a>
+    <div class="hero-top">
+      <div>
+        <p class="hero-name">Marvellino Christian Sanjoto (Ian)</p>
+        <h1>I build the data pipelines ML runs on, and ship ML into iOS apps.</h1>
+        <p class="hero-meta">Data &amp; ML Engineer · BINUS CS graduate · Apple Developer Academy</p>
       </div>
-      <div class="code-card">
-        <div class="code-card-header">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="filename">marvellino.py</span>
-        </div>
-        <div class="code-card-body">
-          <div><span class="cm"># currently building</span></div>
-          <div>role <span class="kw">=</span> <span class="str">"AI/ML &amp; Computer Vision"</span></div>
-          <div>focus <span class="kw">=</span> [<span class="str">"Machine Learning"</span>, <span class="str">"Computer Vision"</span>, <span class="str">"Data Engineering"</span>]</div>
-          <div>status <span class="kw">=</span> <span class="str">"Open to opportunities"</span></div>
-        </div>
-        <div class="code-card-footer">
-          <span class="status-dot"></span> Build succeeded
-        </div>
-      </div>
+      <img class="hero-portrait" src="public/headshot.jpg" width="180" height="180" alt="Portrait of Marvellino Christian Sanjoto">
     </div>
-    <div class="hero-portrait">
-      <img src="public/portrait.jpg" alt="Portrait of Marvellino Christian Sanjoto">
+
+    <figure class="pipeline" tabindex="0" role="img" aria-label="Pipeline I built at Charoen Pokphand: query time cut from 10 seconds to 2, data freshness from daily to hourly" data-pipeline>
+      <ol class="pipeline-track" aria-hidden="true">
+        <li class="node">Source</li>
+        <li class="link"><i></i><i></i><i></i></li>
+        <li class="node node-silver">Silver</li>
+        <li class="link"><i></i><i></i><i></i></li>
+        <li class="node node-gold">Gold</li>
+        <li class="link"><i></i><i></i><i></i></li>
+        <li class="node">App</li>
+      </ol>
+      <dl class="readouts" aria-hidden="true">
+        <div class="readout">
+          <dt>Query time</dt>
+          <dd>
+            <span class="from">10.0 s</span>
+            <span class="leader"></span>
+            <span class="to" data-query>2.0 s</span>
+          </dd>
+        </div>
+        <div class="readout">
+          <dt>Freshness</dt>
+          <dd>
+            <span class="from">daily</span>
+            <span class="leader"></span>
+            <span class="to" data-freshness>hourly</span>
+          </dd>
+        </div>
+      </dl>
+    </figure>
+
+    <div class="actions">
+      <a class="button button-primary" href="mailto:mrvlchristianz0@gmail.com">Email me</a>
+      <a class="button" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
+      <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/marvellinochristiansanjoto" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 </header>
 
-<!-- ============ FEATURED PROJECTS ============ -->
-<section id="projects">
+<section id="work">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Featured Work</span>
-      <h2 class="section-title">Projects</h2>
-      <p class="section-sub">Applied Machine Learning, Computer Vision, and data engineering — built end to end, not just notebooks.</p>
+      <h2>Selected work</h2>
     </div>
 
-    <div class="project-grid">
-
-      <!-- PM2.5 -->
-      <article class="project-card">
-        <div class="project-media">
-          <div class="icon-media">
-            <img src="public/LOGO GOWAYSS.png" alt="GoWays app icon">
-          </div>
+    <article class="featured">
+      <div>
+        <h3>Lakehouse pipelines at Charoen Pokphand</h3>
+        <p class="featured-where">Machine Learning Developer Intern at Charoen Pokphand Indonesia, Feb 2025 – Jan 2026</p>
+        <h4>The problem</h4>
+        <p>The data platform behind the company's analytics and ML use cases is a lakehouse with Silver and Gold layers, spanning hundreds of tables and millions of rows. Data refreshed once a day, and queries took around 10 seconds.</p>
+        <h4>What I did</h4>
+        <p>I built and maintained 2 end-to-end pipelines covering ingestion, transformation, upserts, scheduling and delivery, using Airbyte, Apache Kafka, Apache Flink and Apache Airflow. I then used Dremio reflection tables, query optimization and table compaction to bring query times down.</p>
+      </div>
+      <dl class="facts">
+        <div>
+          <dt>Data freshness</dt>
+          <dd class="fact-value">daily → <span class="final">hourly</span></dd>
         </div>
-        <div class="project-body">
+        <div>
+          <dt>Query execution time</dt>
+          <dd class="fact-value">~10 s → <span class="final">~2 s</span><span class="fact-note">about 80% faster</span></dd>
+        </div>
+        <div>
+          <dt>Pipelines built end to end</dt>
+          <dd class="fact-value">2</dd>
+        </div>
+        <div>
+          <dt>Lakehouse size</dt>
+          <dd class="fact-value text">Hundreds of tables<span class="fact-note">millions of rows across Silver and Gold layers</span></dd>
+        </div>
+      </dl>
+    </article>
+
+    <ul class="rows">
+      <li class="row">
+        <div>
           <h3>GoWays</h3>
-          <p>An application that predicts location-specific air pollution and recommends cycling routes with lower PM2.5 exposure, validated against physical monitoring station data.</p>
-          <div class="tags">
-            <span class="tag">XGBoost</span><span class="tag">Machine Learning</span><span class="tag">Python</span><span class="tag">OpenAQ</span><span class="tag">API</span>
-          </div>
-          <div class="project-links">
-            <a href="projects/pm25-cycling.html">View Case Study →</a>
+          <p>Cycling routes with less PM2.5 exposure: the app predicts location-level air pollution and checks its predictions against OpenAQ monitoring-station data.</p>
+          <p class="my-part"><strong>My part:</strong> researched the XGBoost model for PM2.5 prediction and designed the inhalation-rate formula.</p>
+          <div class="row-links">
+            <a href="projects/pm25-cycling.html">Case study</a>
             <a href="https://github.com/Revanfer14/movair" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
-      </article>
-
-      <!-- Shadow Boxing -->
-      <article class="project-card">
-        <div class="project-media">
-          <div class="icon-media">
-            <img src="public/BoxMaxxing Logo.png" alt="BoxMaxxing app icon">
-          </div>
-        </div>
-        <div class="project-body">
+        <img class="thumb" src="public/goways-icon.png" width="128" height="128" alt="GoWays app icon" loading="lazy">
+      </li>
+      <li class="row">
+        <div>
           <h3>BoxMaxxing</h3>
-          <p>An iOS app that uses Core ML to classify boxing form, summarize the session, and give feedback on how to improve technique.</p>
-          <div class="tags">
-            <span class="tag">Core ML</span><span class="tag">Computer Vision</span><span class="tag">Swift</span><span class="tag">iOS</span>
-          </div>
-          <div class="project-links">
-            <a href="projects/shadow-boxing.html">View Case Study →</a>
+          <p>A shadow-boxing coach for iOS. A Core ML classifier rates your form on the device, then the app summarizes the session and suggests technique fixes.</p>
+          <p class="my-part"><strong>My part:</strong> collected and prepared the training dataset for the Core ML form classifier, and worked on the app.</p>
+          <div class="row-links">
+            <a href="projects/shadow-boxing.html">Case study</a>
             <a href="https://github.com/Geoleno/BoxMaxxingFinal" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
-      </article>
-
-      <!-- Research -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="public/hyperpigmented.jpg" alt="Hyperpigmented skin disease classification research">
-        </div>
-        <div class="project-body">
-          <h3>Deep Learning Research — Hyperpigmented Skin Disease Classification</h3>
-          <p>A comparative study of deep learning algorithms for image-based classification of hyperpigmented skin disease, published in Procedia Computer Science (Elsevier).</p>
-          <div class="tags">
-            <span class="tag">Deep Learning</span><span class="tag">Image Classification</span><span class="tag">Python</span><span class="tag">Research</span>
-          </div>
-          <div class="project-links">
-            <a href="projects/research-hyperpigmented.html">View Case Study →</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Bicep Curl -->
-      <article class="project-card">
-        <div class="project-media">
-          <div class="icon-media">
-            <img src="public/Flex.png" alt="Flex app icon">
-          </div>
-        </div>
-        <div class="project-body">
+        <img class="thumb" src="public/boxmaxxing-icon.jpg" width="128" height="128" alt="BoxMaxxing app icon" loading="lazy">
+      </li>
+      <li class="row">
+        <div>
           <h3>Flex</h3>
-          <p>An iOS app using Apple's Vision framework to detect exercise movement and count bicep curl repetitions in real time.</p>
-          <div class="tags">
-            <span class="tag">Vision</span><span class="tag">Computer Vision</span><span class="tag">Swift</span><span class="tag">iOS</span>
-          </div>
-          <div class="project-links">
-            <a href="projects/bicep-curl.html">View Case Study →</a>
+          <p>An iOS app that counts bicep-curl repetitions in real time, using pose detection from Apple's Vision framework.</p>
+          <p class="my-part"><strong>My part:</strong> built the whole app, solo.</p>
+          <div class="row-links">
+            <a href="projects/bicep-curl.html">Case study</a>
             <a href="https://github.com/MarvellinoCS/Flex" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
-      </article>
-
-    </div>
+        <img class="thumb" src="public/flex-icon.jpg" width="128" height="128" alt="Flex app icon" loading="lazy">
+      </li>
+      <li class="row">
+        <div>
+          <h3>Skin-disease classification research</h3>
+          <p>A comparative study of deep learning models for classifying hyperpigmented skin disease from images, published in Procedia Computer Science (Elsevier).</p>
+          <p class="my-part"><strong>My part:</strong> co-author.</p>
+          <div class="row-links">
+            <a href="projects/research-hyperpigmented.html">Case study</a>
+            <a href="https://doi.org/10.1016/j.procs.2024.10.342" target="_blank" rel="noopener">Paper</a>
+            <a href="https://github.com/MarvellinoCS/Hyperpigmented-Skin-Disease-Classification" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <img class="thumb" src="public/hyperpigmented.jpg" width="128" height="128" alt="Sample image from the skin-disease classification study" loading="lazy">
+      </li>
+    </ul>
   </div>
 </section>
 
-<div class="pull-quote">
-  <div class="container">
-    <p>Every pipeline, model, and app here was built to work end-to-end — not just to run in a notebook.</p>
-  </div>
-</div>
-
-<!-- ============ ABOUT ============ -->
-<section id="about">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">About</span>
-      <h2 class="section-title">Background</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-block">
-        <h3>Summary</h3>
-        <p>I'm a Computer Science graduate from BINUS University focused on Artificial Intelligence, Machine Learning, and Computer Vision, with hands-on experience across the full stack of applied ML — from production-scale data pipelines to on-device Core ML applications. My work connects data engineering, model development, and mobile deployment rather than treating them as separate disciplines.</p>
-        <p>I've contributed to a production lakehouse architecture handling hundreds of tables and millions of rows, built iOS applications using Core ML and Vision for movement analysis, developed an ML-driven route recommendation system, and co-authored a published deep learning research paper on medical image classification.</p>
-      </div>
-      <div class="about-block">
-        <h3>Education</h3>
-        <ul>
-          <li><strong>Bachelor of Computer Science</strong> — BINUS University</li>
-          <li>Freshmen Partner — supported and guided new students for one year</li>
-          <li>Steering Committee Member — Sumpah Pemuda event</li>
-          <li>Master of Ceremonies — BINUS Festival</li>
-          <li>IT student organization leadership training</li>
-        </ul>
-        <h3 style="margin-top: 28px;">Leadership &amp; Activities (HIMTI)</h3>
-        <ul>
-          <li>Helped coordinate a welcoming event for 300+ new students</li>
-          <li>Assisted the Events Division for SESVent (~30 participants)</li>
-          <li>Secured 2 guest speakers for a monthly organizational event</li>
-          <li>Selected as a speaker to share organizational experience</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section id="skills">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Capabilities</span>
-      <h2 class="section-title">Technical Skills</h2>
-      <p class="section-sub">Organized by what they're used for, not a wall of logos.</p>
-    </div>
-    <div class="skills-grid">
-
-      <div class="skill-group">
-        <h3>Machine Learning</h3>
-        <div class="skill-list">
-          <span class="tag">XGBoost</span><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span><span class="tag">Core ML</span>
-        </div>
-        <div class="skill-evidence"><strong>XGBoost</strong> → GoWays<br><strong>Core ML</strong> → BoxMaxxing<br><strong>Deep Learning</strong> → Skin Disease Research</div>
-      </div>
-
-      <div class="skill-group">
-        <h3>Programming</h3>
-        <div class="skill-list">
-          <span class="tag">Python</span><span class="tag">Swift</span><span class="tag">C</span>
-        </div>
-        <div class="skill-evidence">Used across ML pipelines (Python) and iOS applications (Swift).</div>
-      </div>
-
-      <div class="skill-group">
-        <h3>Data Engineering</h3>
-        <div class="skill-list">
-          <span class="tag">Dremio</span><span class="tag">Airflow</span><span class="tag">Kafka</span><span class="tag">Flink</span><span class="tag">Pinot</span><span class="tag">Airbyte</span>
-        </div>
-        <div class="skill-evidence">→ Production lakehouse pipelines (Silver/Gold layers, hourly freshness)</div>
-      </div>
-
-      <div class="skill-group">
-        <h3>Data</h3>
-        <div class="skill-list">
-          <span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">Data Cleaning</span><span class="tag">Data Visualization</span>
-        </div>
-        <div class="skill-evidence">Used for query optimization and reflection tables in production data systems.</div>
-      </div>
-
-      <div class="skill-group">
-        <h3>Mobile</h3>
-        <div class="skill-list">
-          <span class="tag">iOS</span><span class="tag">Swift</span><span class="tag">Vision</span><span class="tag">ARKit</span>
-        </div>
-        <div class="skill-evidence"><strong>Vision</strong> → Flex<br><strong>Core ML</strong> → BoxMaxxing</div>
-      </div>
-
-      <div class="skill-group">
-        <h3>Infrastructure</h3>
-        <div class="skill-list">
-          <span class="tag">Kubernetes</span><span class="tag">Git</span>
-        </div>
-        <div class="skill-evidence">Production system troubleshooting &amp; stabilization in Kubernetes environments.</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ EXPERIENCE ============ -->
 <section id="experience">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Experience</span>
-      <h2 class="section-title">Where I've worked</h2>
+      <h2>Experience</h2>
     </div>
-    <div class="timeline">
 
-      <div class="timeline-item">
-        <div class="timeline-meta">
-          <span class="role">Machine Learning / Data Engineering Intern</span>
-          <span>PT Charoen Pokphand Indonesia · Feb 2025 – Jan 2026</span>
-        </div>
-        <div class="timeline-body">
+    <ol class="timeline">
+      <li class="job">
+        <p class="job-dates">Mar 2026 – Dec 2026</p>
+        <div>
+          <h3>iOS Developer Intern</h3>
+          <p class="job-org">Apple Developer Academy @ BINUS</p>
           <ul>
-            <li>Contributed to a lakehouse architecture using Silver and Gold data layers, working with hundreds of tables and millions of rows of data.</li>
-            <li>Built and maintained 2 end-to-end data pipelines covering ingestion, transformation, upsert, scheduling, and delivery.</li>
-            <li>Improved data freshness from daily to hourly.</li>
-            <li>Reduced query execution time from approximately 10 seconds to 2 seconds — an 80% reduction — using reflection tables, query optimization, and table compaction.</li>
-            <li>Collaborated with mobile, AI, and business teams; supported troubleshooting and stabilization of production data systems in Kubernetes environments.</li>
+            <li>Building iOS apps in Swift in a team-based program, focused on on-device machine learning.</li>
+            <li><a href="projects/shadow-boxing.html">BoxMaxxing</a> (shadow-boxing coach): collected and prepared the training dataset for a Core ML classifier that rates boxing form, and contributed to the app, which summarizes each session and suggests technique fixes.</li>
+            <li><a href="projects/bicep-curl.html">Flex</a> (built solo): counts bicep-curl repetitions in real time using pose detection from Apple's Vision framework.</li>
+            <li><a href="projects/pm25-cycling.html">GoWays</a> (cycling routes): researched the XGBoost model that predicts location-level PM2.5 and designed the inhalation-rate formula, with predictions checked against OpenAQ monitoring-station data.</li>
+            <li>TanyaLe: an AR alternative to questionnaires, with multiple-choice questions, a photo booth, an emoji slider and location-based sharing.</li>
           </ul>
-          <div class="tags">
-            <span class="tag">Dremio</span><span class="tag">Apache Airflow</span><span class="tag">Apache Kafka</span><span class="tag">Airbyte</span><span class="tag">Apache Pinot</span><span class="tag">Apache Flink</span><span class="tag">Kubernetes</span>
-          </div>
         </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-meta">
-          <span class="role">iOS Developer Intern</span>
-          <span>Apple Developer Academy @ BINUS · Mar 2026 – Dec 2026</span>
-        </div>
-        <div class="timeline-body">
+      </li>
+      <li class="job">
+        <p class="job-dates">Feb 2025 – Jan 2026</p>
+        <div>
+          <h3>Machine Learning Developer Intern</h3>
+          <p class="job-org">Charoen Pokphand Indonesia, North Jakarta</p>
           <ul>
-            <li>Developed BoxMaxxing, an iOS application for shadow boxing that uses Core ML to classify boxing form, summarize sessions, and provide feedback for improving technique.</li>
-            <li>Combined machine learning, movement analysis, and on-device Core ML deployment in a mobile application.</li>
+            <li>Worked on the data platform behind analytics and ML use cases: a lakehouse with Silver and Gold layers spanning hundreds of tables and millions of rows.</li>
+            <li>Built and maintained 2 end-to-end data pipelines covering ingestion, transformation, upserts, scheduling and delivery, using Airbyte, Apache Kafka, Apache Flink and Apache Airflow.</li>
+            <li>Improved data freshness from daily to hourly refreshes.</li>
+            <li>Cut query execution time from ~10 s to ~2 s (about 80%) using Dremio reflection tables, query optimization and table compaction.</li>
+            <li>Troubleshot and helped stabilize production data systems running on Kubernetes, working with the mobile, AI and business teams.</li>
           </ul>
-          <div class="tags">
-            <span class="tag">Core ML</span><span class="tag">Computer Vision</span><span class="tag">Swift</span><span class="tag">iOS</span>
-          </div>
+          <p class="job-tools">Tools: Apache Kafka, Apache Airflow, Apache Flink, Apache Pinot, Airbyte, Dremio, SQL, Kubernetes</p>
         </div>
-      </div>
-
-    </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- ============ RESEARCH ============ -->
 <section id="research">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Publication</span>
-      <h2 class="section-title">Research</h2>
+      <h2>Research</h2>
     </div>
-    <div class="research-card">
-      <div>
-        <h3>A Comparative Study of Deep Learning Algorithms for Image-Based Classification of Hyperpigmented Skin Disease</h3>
-        <div class="research-venue">Procedia Computer Science — Elsevier</div>
-        <p>A research study comparing deep learning approaches for classifying hyperpigmented skin conditions from dermatoscopy images, aimed at supporting more accurate and accessible early detection.</p>
-        <p style="font-size: 0.875rem; color: var(--text-faint);">My role: Researcher.</p>
+
+    <div class="paper">
+      <h3>A Comparative Study of Deep Learning Algorithms for Image-Based Classification of Hyperpigmented Skin Disease</h3>
+      <p class="paper-venue">Procedia Computer Science, Elsevier. Co-author.</p>
+      <p>The study compares deep learning models for classifying hyperpigmented skin conditions from dermatoscopy images, aimed at supporting more accurate and accessible early detection.</p>
+      <div class="row-links">
+        <a href="https://doi.org/10.1016/j.procs.2024.10.342" target="_blank" rel="noopener">Read the paper</a>
+        <a href="https://github.com/MarvellinoCS/Hyperpigmented-Skin-Disease-Classification" target="_blank" rel="noopener">Code on GitHub</a>
+        <a href="projects/research-hyperpigmented.html">Case study</a>
       </div>
-      <div class="btn-row" style="flex-direction: column; align-items: stretch;">
-        <a href="projects/research-hyperpigmented.html" class="btn">Read Case Study</a>
-        <a href="https://github.com/MarvellinoCS/Hyperpigmented-Skin-Disease-Classification" target="_blank" rel="noopener" class="btn">Code on GitHub</a>
-        <a href="https://doi.org/10.1016/j.procs.2024.10.342" target="_blank" rel="noopener" class="btn">Read Paper (DOI)</a>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Models and results</caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col" class="num">Training accuracy</th>
+              <th scope="col" class="num">Test accuracy</th>
+              <th scope="col" class="num">AUC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">YOLO</th><td class="num">97.43%</td><td class="num best">97.56%</td><td class="num">0.97</td></tr>
+            <tr><th scope="row">DenseNet201</th><td class="num">100%</td><td class="num">87.18%</td><td class="num best">0.99</td></tr>
+            <tr><th scope="row">InceptionResNetV2</th><td class="num">98.77%</td><td class="num">89.74%</td><td class="num">0.94</td></tr>
+            <tr><th scope="row">GoogLeNet</th><td class="num">93.8%</td><td class="num">87.18%</td><td class="num">0.90</td></tr>
+            <tr><th scope="row">MobileNet</th><td class="num">100%</td><td class="num">79.49%</td><td class="num">0.98</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">DenseNet201 had the highest AUC and YOLO the highest test accuracy; the gap between training and test accuracy for several models points to overfitting on a small dataset, which is the main limitation of this study.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <h2>About</h2>
+    </div>
+    <div class="about">
+      <div class="about-text">
+        <p>I build the data pipelines machine learning depends on, and I've shipped on-device ML in iOS apps. At Charoen Pokphand Indonesia I moved a lakehouse from daily to hourly data and cut a 10-second query to 2. At Apple Developer Academy @ BINUS I build iOS apps where the model runs on the phone. I've also co-authored a published deep learning study and wrote my thesis on colorectal cancer prediction.</p>
+      </div>
+      <div class="education">
+        <h3>Education</h3>
+        <p>Bachelor of Computer Science, BINUS University</p>
+        <dl>
+          <dt>Dates</dt><dd>Sep 2022 – Jun 2026</dd>
+          <dt>GPA</dt><dd><span class="data">3.79 / 4.00</span></dd>
+          <dt>Thesis</dt><dd>Colorectal cancer prediction</dd>
+        </dl>
+        <h4>Activities</h4>
+        <ul class="prose">
+          <li>Freshmen Partner: a year of mentoring first-year students</li>
+          <li>HIMTI Creative &amp; Design: helped run a welcoming event for 300+ new students and secured 2 guest speakers for a monthly event</li>
+          <li>MC at BINUS Festival</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ OTHER PROJECTS ============ -->
-<section id="other-projects">
+<section id="skills">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">More</span>
-      <h2 class="section-title">Other Projects</h2>
-      <p class="section-sub">Earlier and smaller projects spanning full-stack development, AR, and applied ML.</p>
+      <h2>Skills, by where I used them</h2>
     </div>
-    <div class="other-grid">
-
-      <div class="other-card">
-        <img src="public/TanyaLe.png" alt="TanyaLe app icon">
-        <div>
-          <h4>TanyaLe</h4>
-          <p>An AR-based alternative to conventional questionnaires — multiple-choice questions, photo booth, emoji slider, and location-based sharing using Apple's AR framework.</p>
-          <div class="project-links"><a href="https://github.com/clarissa-ad/TanyaLe" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
+    <dl class="skills">
+      <div>
+        <dt>Data engineering<span>Charoen Pokphand lakehouse</span></dt>
+        <dd>Apache Kafka, Apache Flink, Apache Airflow, Apache Pinot, Airbyte, Dremio (reflection tables, query optimization, table compaction), SQL, Kubernetes</dd>
       </div>
-
-      <div class="other-card">
-        <img src="public/smarty.png" alt="AI Energy Saver Smarty">
-        <div>
-          <h4>AI Energy Saver (Smarty)</h4>
-          <p>Computer-vision presence detection on an ESP32 microcontroller that automatically switches appliances on or off to reduce energy waste.</p>
-          <div class="project-links"><a href="https://github.com/MarvellinoCS/AI-Energy-Saver" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
+      <div>
+        <dt>On-device ML for iOS<span>BoxMaxxing, Flex</span></dt>
+        <dd>Swift, Core ML, Vision (pose detection), training-data collection and preparation</dd>
       </div>
-
-      <div class="other-card">
-        <img src="public/chatbot.png" alt="RAG chatbot">
-        <div>
-          <h4>RAG Chatbot</h4>
-          <p>An AI chatbot using LLMs and Retrieval-Augmented Generation to answer questions grounded in knowledge extracted from PDF documents.</p>
-          <div class="project-links"><a href="https://github.com/MarvellinoCS/Chatbot" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
+      <div>
+        <dt>Machine learning<span>GoWays, skin-disease study</span></dt>
+        <dd>Python, XGBoost, deep learning for image classification (YOLO, DenseNet201, InceptionResNetV2, GoogLeNet, MobileNet)</dd>
       </div>
-
-      <div class="other-card">
-        <img src="public/medical.png" alt="Medical recommendation system">
-        <div>
-          <h4>Medical Recommendation System</h4>
-          <p>A web platform that uses machine learning to predict possible conditions from symptoms and recommend medications, precautions, diet, and workouts.</p>
-          <div class="project-links"><a href="https://github.com/MarvellinoCS/Medical-Recomendation-System-using-Machine-Learning" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
+      <div>
+        <dt>Everyday tools<span>Across projects</span></dt>
+        <dd>Python, Swift, SQL, C, Git</dd>
       </div>
+    </dl>
+  </div>
+</section>
 
-      <div class="other-card">
-        <img src="public/feastease.png" alt="FeastEase">
+<section id="more">
+  <div class="container">
+    <div class="section-head">
+      <h2>More projects</h2>
+      <p>Earlier and smaller projects in full-stack development, AR and applied ML.</p>
+    </div>
+    <ul class="more">
+      <li>
+        <img src="public/tanyale-icon.png" width="56" height="56" alt="" loading="lazy">
         <div>
-          <h4>FeastEase</h4>
-          <p>A one-stop platform for personalized diet catering — tailored meals, user-friendly tools, and seamless service options.</p>
-          <div class="project-links">
+          <h3>TanyaLe</h3>
+          <p>An AR alternative to questionnaires: multiple-choice questions, a photo booth, an emoji slider and location-based sharing.</p>
+          <div class="row-links"><a href="https://github.com/clarissa-ad/TanyaLe" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </li>
+      <li>
+        <img src="public/smarty.jpg" width="56" height="56" alt="" loading="lazy">
+        <div>
+          <h3>AI Energy Saver (Smarty)</h3>
+          <p>Computer-vision presence detection on an ESP32 that switches appliances on or off to cut energy waste.</p>
+          <div class="row-links"><a href="https://github.com/MarvellinoCS/AI-Energy-Saver" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </li>
+      <li>
+        <img src="public/chatbot-icon.png" width="56" height="56" alt="" loading="lazy">
+        <div>
+          <h3>RAG chatbot</h3>
+          <p>A chatbot that uses an LLM with retrieval-augmented generation to answer questions from PDF documents.</p>
+          <div class="row-links"><a href="https://github.com/MarvellinoCS/Chatbot" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </li>
+      <li>
+        <img src="public/medical.jpg" width="56" height="56" alt="" loading="lazy">
+        <div>
+          <h3>Medical recommendation system</h3>
+          <p>A web platform that predicts possible conditions from symptoms and recommends medications, precautions, diet and workouts.</p>
+          <div class="row-links"><a href="https://github.com/MarvellinoCS/Medical-Recomendation-System-using-Machine-Learning" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </li>
+      <li>
+        <img src="public/feastease-icon.png" width="56" height="56" alt="" loading="lazy">
+        <div>
+          <h3>FeastEase</h3>
+          <p>A platform for personalized diet catering, with tailored meals and ordering tools.</p>
+          <div class="row-links">
             <a href="https://github.com/MarvellinoCS/FeastEase" target="_blank" rel="noopener">GitHub</a>
             <a href="https://w-ptra.github.io/FeastEaseV2.github.io/index.html" target="_blank" rel="noopener">Website</a>
           </div>
         </div>
-      </div>
-
-      <div class="other-card">
-        <img src="public/basuan.jpeg" alt="BASUAN banking application">
+      </li>
+      <li>
+        <img src="public/basuan.jpeg" width="56" height="56" alt="" loading="lazy">
         <div>
-          <h4>BASUAN</h4>
-          <p>A terminal-based banking application with registration, login, profile management, deposits, withdrawals, and balance tracking.</p>
-          <div class="project-links"><a href="https://github.com/MarvellinoCS/BASUAN-OOP" target="_blank" rel="noopener">GitHub</a></div>
+          <h3>BASUAN</h3>
+          <p>A terminal banking app with registration, login, profiles, deposits, withdrawals and balance tracking.</p>
+          <div class="row-links"><a href="https://github.com/MarvellinoCS/BASUAN-OOP" target="_blank" rel="noopener">GitHub</a></div>
         </div>
-      </div>
-
-    </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
-<section id="contact">
+<section id="contact" class="contact">
   <div class="container">
-    <div class="contact-grid">
-      <div>
-        <span class="eyebrow">Contact</span>
-        <h2 class="section-title">Let's talk</h2>
-        <p class="section-sub">Open to AI/ML, Computer Vision, and Data Engineering roles. Reach out directly or send a message.</p>
-        <div class="contact-links">
-          <a class="contact-link" href="mailto:mrvlchristianz0@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-            mrvlchristianz0@gmail.com
-          </a>
-          <a class="contact-link" href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" fill="currentColor" style="width:18px;height:18px;color:var(--accent);"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            github.com/MarvellinoCS
-          </a>
-          <a class="contact-link" href="https://www.linkedin.com/in/marvellino-christian-sanjoto-4423b02b8" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" fill="currentColor" style="width:18px;height:18px;color:var(--accent);"><path d="M13.5 0h-11A2.5 2.5 0 0 0 0 2.5v11A2.5 2.5 0 0 0 2.5 16h11a2.5 2.5 0 0 0 2.5-2.5v-11A2.5 2.5 0 0 0 13.5 0zM4.94 13.5H2.42V6h2.52v7.5zM3.68 4.92a1.46 1.46 0 1 1 0-2.92 1.46 1.46 0 0 1 0 2.92zM13.5 13.5h-2.51V9.85c0-.87-.02-2-1.22-2-1.22 0-1.4.95-1.4 1.93v3.72H5.86V6h2.41v1.03h.03c.34-.64 1.16-1.32 2.38-1.32 2.55 0 3.02 1.68 3.02 3.86v3.93z"/></svg>
-            LinkedIn
-          </a>
-          <a class="contact-link" href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Download Resume
-          </a>
-        </div>
-      </div>
-      <div>
-        <form id="contact-form" data-mailto="mrvlchristianz0@gmail.com">
-          <div class="form-field">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div class="form-field">
-            <label for="email">Your email</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div class="form-field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
-      </div>
+    <h2>Get in touch</h2>
+    <p>Open to Data Engineering, ML Engineering and iOS + ML roles in Jakarta, remote or abroad.</p>
+    <div class="email">
+      <a href="mailto:mrvlchristianz0@gmail.com" data-email>mrvlchristianz0@gmail.com</a>
+      <button class="button" type="button" data-copy>Copy email</button>
+      <span class="visually-hidden" role="status" data-copy-status></span>
+    </div>
+    <div class="actions">
+      <a href="https://www.linkedin.com/in/marvellinochristiansanjoto" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/MarvellinoCS" target="_blank" rel="noopener">GitHub</a>
+      <a href="public/CV_Marvellino_Christian_Sanjoto.pdf" download>Download CV</a>
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="container">
-    © <span id="year"></span> Marvellino Christian Sanjoto. Built from scratch.
+    © <span data-year>2026</span> Marvellino Christian Sanjoto. Built from scratch.
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="js/main.js"></script>
 </body>
 </html>
